@@ -1,0 +1,5 @@
+html { scroll-behavior: smooth; }
+::selection { color: #fff; background: #1769aa; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; }
+}
